@@ -43,11 +43,13 @@ This is the final official release of Dark Lotus Security.
 👉 https://www.youtube.com/watch?v=JQ-2Sa8xZ88&ab
 
 🌐 The Forum download  software
-<img width="1699" height="1054" alt="Screenshot 2025-07-24 210503" src="https://github.com/user-attachments/assets/d0e317f9-e712-4347-8b77-1bde53de82d1" />
-:
 👉 https://darkweb1.xyz/forums/viewtopic.php?p=11#p11
 
 🧠 This is the FINAL version.
 Future development will focus on new tools — not updates to Dark Lotus.
 
 🔗 Created by: @XenoByte & @ByteMeBaby
+
+<img width="1699" height="1054" alt="Screenshot 2025-07-24 210503" src="https://github.com/user-attachments/assets/d0e317f9-e712-4347-8b77-1bde53de82d1" />
+
+
